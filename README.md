@@ -6,7 +6,7 @@
 
 ## Overview
 
-A self-hosted security stack designed around defense-in-depth, zero trust networking, VLAN segmentation, and complete infrastructure-as-code. Every service runs on its own dedicated host. Excluding the Headscale VPS (Ubuntu) and the OPNsense router/firewall, every host is declared in version-controlled NixOS configuration. No configuration drift, no undocumented changes — the repository is the system.
+A self-hosted security stack designed around defense-in-depth, zero trust networking, VLAN segmentation, and complete infrastructure-as-code. Every service runs on its own dedicated host. Every host is declared in version-controlled NixOS configuration. No configuration drift, no undocumented changes — the repository is the system.
 
 Built for hands-on learning and portfolio demonstration across network security, SIEM engineering, host-based intrusion detection, network segmentation, encrypted private networking, and secrets management.
 
